@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <main>
+        <!-- form é o container principal do formulário-->
+         <!-- action é o atributo que define o destino para onde os dados do formulário serão enviados-->
+
+        <form action="">
+
+            <fieldset>
+                <legend>Preencha os campos abaixo</legend>
+<!-- for name = id name  type text-->
+ <!-- a label é interessante para mostrar sobre o que é a informação do forms-->
+                <label for="nome"> Nome:</label>
+
+                <input type="text" name="nome" id="nome"/>
+                <div>
+
+                </div>
+<!-- for email = type email tem que ser email pra entender que é um email-->
+                <label for="email"> E-mail:</label>
+                <input type="email" name="email" id="email" placeholder="Exemplo@hotmail.com">
+                <!--o placeholder serve para dar um exemplo dentro da caixa-->
+                <div>
+                    <label for="senha">Senha:</label>
+                    <input type="password" name="senha" id="senha">
+                    <!--o input password faz que as senhas sejam escondidas com bolinhas-->
+                </div>
+                <div>
+                    <!-- de preferencia colocar o for sem espaço e usar o camel case com o caps nas primeiras letras antes do espaço-->
+                    <label for="dataDeNascimento">Data de Nascimento</label>
+                    <input type="date" name="dataDeNascimento" id="dataDeNascimento">
+                </div>
+                <div>
+                    <label for="NomeDaMae">Nome da Mãe</label>
+                    <input type="text" name="NomeDamae" id="NomeDaMae">
+                </div>
+                <div>
+<!--com o HTML eu só consigo ir listando os estados uma vez por cada TAG Option-->
+                    <label for="estado">Estado:</label>
+                    <select name="estado" id="estado">
+                        <option value="AC">AC</option>
+                        <option value="RJ">RJ</option>
+                        
+                        
+                    </select>
+                </div>
+                <div>
+<label for="tamanho">Tamanho da roupa:</label>
+<select name="tamanho" id="tamanho">
+<option value="P">P</option>
+<option value="M">M</option>
+<option value="G">G</option>
+</select>
+</div>
+
+
+
+            </fieldset>
+
+            <FIELDset>
+                <LEGEND>Monte seu açai</LEGEND>
+                <input type="checkbox" name="leitePo" id="leitePo">
+                <label for="leitePo">Leite em Pó</label>
+                <input type="checkbox" name="granulado" id="granulado">
+                <label for="granulado">Granulado</label>
+
+            </FIELDset>
+            <fieldset>
+                <!-- o Ideal não é usar o checkbox pra idade pois pode confundir, talvez seria o ideal usar o radio-->
+                <legend>Qual sua idade</legend>
+                <input type="checkbox" name="10-15" id="10-15">
+                <label for="10-15">10-15 anos</label>
+                <input type="checkbox" name="16-20" id="">
+                <label for="16-20">16-20 anos</label>
+            </fieldset>
+            <fieldset>
+                <!--O input do tipo radio, precisam trabalhar em grupo. E o grupo é definido através do atributo "name" , todos os "name" precisam ser o mesmo.-->
+                <legend>Selecione seu Gênero:</legend>
+                <input type="radio" name="masculido" id="masculino">
+                <label for="masculino">Masculino</label>
+                <input type="radio" name="feminino" id="feminino">
+                <label for="feminino">Feminino</label>
+                <input type="radio" name="naoInformar" id="naoInformar">
+                <label for="naoInformar">Não Informar</label>
+
+            </fieldset>
+            <!-- quando o name está marcado com o  mesmo nome no campo os atributos não vão ser marcados todos juntos e quando o name estiver diferente pode dar errado e todos vão poder ser marcados no radio-->
+            <fieldset>
+<legend>Selecione seu Gênero</legend>
+            <input type="radio" name="genero" id="masculino">
+                <label for="masculino">Masculino</label>
+                <input type="radio" name="genero" id="feminino">
+                <label for="feminino">Feminino</label>
+                <input type="radio" name="genero" id="naoInformar">
+                <label for="naoInformar">Não Informar</label>
+            </fieldset>
+
+
+        </form>
+
+
+    </main>
+</body>
+</html>
